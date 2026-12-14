@@ -54,6 +54,7 @@ Detail per TC ada di [`STATUS.md`](STATUS.md).
 - Jangan mengubah expected outcome hanya supaya test Pass.
 - Jangan commit kredensial, password, token, atau data pribadi.
 - Untuk perubahan besar, buat branch lalu Pull Request; jangan force-push ke `main`.
+- Tracking automation: [Issue #1](https://github.com/hanansj789/matematika-fst-qa/issues/1). Komentar di sana setelah run selesai.
 
 ## Anggota
 
