@@ -1,0 +1,22 @@
+# Katalon / Java
+.gradle/
+bin/
+build/
+Reports/
+*.log
+*.tmp
+*.bak
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+.vscode/
+
+# Jangan commit artefak besar
+*.mp4
+*.mkv
+*.webm
